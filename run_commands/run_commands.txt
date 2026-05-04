@@ -1,0 +1,14 @@
+### ARM
+az deployment group create -n json -g <RG_NAME> --template-file ./vnet-template-01-with_parameters.json 
+
+### BICEP
+az deployment group create -n bicep -g <RG_NAME> --template-file ./vnet-template-01.bicep  
+
+### terraform
+terraform.tfvars # update RG name
+
+terraform init
+terraform fmt
+terraform validate
+terraform plan
+terraform apply
